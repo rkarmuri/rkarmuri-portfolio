@@ -163,5 +163,6 @@ footer div{flex-wrap:wrap}
 .freelance-grid .project-info{padding:18px}
 .freelance-grid .project-info h3{font-size:19px}
 .freelance-grid .project-info p{font-size:12px}
-.verseabide-image{display:grid;place-items:center;background:linear-gradient(135deg,#162536,#111923);color:var(--muted);font:10px 'DM Mono';letter-spacing:.1em}
+.verseabide-image{display:grid;place-items:center;background:#182317}
+.verseabide-image img{object-fit:contain;padding:8px}
 @media(max-width:760px){.freelance-work{padding-top:42px}.freelance-intro{margin-top:20px}.freelance-grid{grid-template-columns:1fr}}
